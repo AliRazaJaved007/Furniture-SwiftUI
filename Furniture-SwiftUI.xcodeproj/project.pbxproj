@@ -1,0 +1,587 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FA32630D2C17312B00372293 /* Furniture_SwiftUIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA32630C2C17312B00372293 /* Furniture_SwiftUIApp.swift */; };
+		FA32630F2C17312B00372293 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA32630E2C17312B00372293 /* ContentView.swift */; };
+		FA3263112C17312E00372293 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA3263102C17312E00372293 /* Assets.xcassets */; };
+		FA3263142C17312E00372293 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA3263132C17312E00372293 /* Preview Assets.xcassets */; };
+		FA32631E2C17312F00372293 /* Furniture_SwiftUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA32631D2C17312F00372293 /* Furniture_SwiftUITests.swift */; };
+		FA3263282C17312F00372293 /* Furniture_SwiftUIUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA3263272C17312F00372293 /* Furniture_SwiftUIUITests.swift */; };
+		FA32632A2C17312F00372293 /* Furniture_SwiftUIUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA3263292C17312F00372293 /* Furniture_SwiftUIUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FA32631A2C17312F00372293 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA3263012C17312B00372293 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA3263082C17312B00372293;
+			remoteInfo = "Furniture-SwiftUI";
+		};
+		FA3263242C17312F00372293 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA3263012C17312B00372293 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA3263082C17312B00372293;
+			remoteInfo = "Furniture-SwiftUI";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FA3263092C17312B00372293 /* Furniture-SwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Furniture-SwiftUI.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA32630C2C17312B00372293 /* Furniture_SwiftUIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Furniture_SwiftUIApp.swift; sourceTree = "<group>"; };
+		FA32630E2C17312B00372293 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FA3263102C17312E00372293 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA3263132C17312E00372293 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		FA3263192C17312F00372293 /* Furniture-SwiftUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Furniture-SwiftUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA32631D2C17312F00372293 /* Furniture_SwiftUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Furniture_SwiftUITests.swift; sourceTree = "<group>"; };
+		FA3263232C17312F00372293 /* Furniture-SwiftUIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Furniture-SwiftUIUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA3263272C17312F00372293 /* Furniture_SwiftUIUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Furniture_SwiftUIUITests.swift; sourceTree = "<group>"; };
+		FA3263292C17312F00372293 /* Furniture_SwiftUIUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Furniture_SwiftUIUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA3263062C17312B00372293 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA3263162C17312F00372293 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA3263202C17312F00372293 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FA3263002C17312B00372293 = {
+			isa = PBXGroup;
+			children = (
+				FA32630B2C17312B00372293 /* Furniture-SwiftUI */,
+				FA32631C2C17312F00372293 /* Furniture-SwiftUITests */,
+				FA3263262C17312F00372293 /* Furniture-SwiftUIUITests */,
+				FA32630A2C17312B00372293 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FA32630A2C17312B00372293 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA3263092C17312B00372293 /* Furniture-SwiftUI.app */,
+				FA3263192C17312F00372293 /* Furniture-SwiftUITests.xctest */,
+				FA3263232C17312F00372293 /* Furniture-SwiftUIUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA32630B2C17312B00372293 /* Furniture-SwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				FA32630C2C17312B00372293 /* Furniture_SwiftUIApp.swift */,
+				FA32630E2C17312B00372293 /* ContentView.swift */,
+				FA3263102C17312E00372293 /* Assets.xcassets */,
+				FA3263122C17312E00372293 /* Preview Content */,
+			);
+			path = "Furniture-SwiftUI";
+			sourceTree = "<group>";
+		};
+		FA3263122C17312E00372293 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				FA3263132C17312E00372293 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		FA32631C2C17312F00372293 /* Furniture-SwiftUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FA32631D2C17312F00372293 /* Furniture_SwiftUITests.swift */,
+			);
+			path = "Furniture-SwiftUITests";
+			sourceTree = "<group>";
+		};
+		FA3263262C17312F00372293 /* Furniture-SwiftUIUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FA3263272C17312F00372293 /* Furniture_SwiftUIUITests.swift */,
+				FA3263292C17312F00372293 /* Furniture_SwiftUIUITestsLaunchTests.swift */,
+			);
+			path = "Furniture-SwiftUIUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FA3263082C17312B00372293 /* Furniture-SwiftUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA32632D2C17312F00372293 /* Build configuration list for PBXNativeTarget "Furniture-SwiftUI" */;
+			buildPhases = (
+				FA3263052C17312B00372293 /* Sources */,
+				FA3263062C17312B00372293 /* Frameworks */,
+				FA3263072C17312B00372293 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Furniture-SwiftUI";
+			productName = "Furniture-SwiftUI";
+			productReference = FA3263092C17312B00372293 /* Furniture-SwiftUI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FA3263182C17312F00372293 /* Furniture-SwiftUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA3263302C17312F00372293 /* Build configuration list for PBXNativeTarget "Furniture-SwiftUITests" */;
+			buildPhases = (
+				FA3263152C17312F00372293 /* Sources */,
+				FA3263162C17312F00372293 /* Frameworks */,
+				FA3263172C17312F00372293 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA32631B2C17312F00372293 /* PBXTargetDependency */,
+			);
+			name = "Furniture-SwiftUITests";
+			productName = "Furniture-SwiftUITests";
+			productReference = FA3263192C17312F00372293 /* Furniture-SwiftUITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FA3263222C17312F00372293 /* Furniture-SwiftUIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA3263332C17312F00372293 /* Build configuration list for PBXNativeTarget "Furniture-SwiftUIUITests" */;
+			buildPhases = (
+				FA32631F2C17312F00372293 /* Sources */,
+				FA3263202C17312F00372293 /* Frameworks */,
+				FA3263212C17312F00372293 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA3263252C17312F00372293 /* PBXTargetDependency */,
+			);
+			name = "Furniture-SwiftUIUITests";
+			productName = "Furniture-SwiftUIUITests";
+			productReference = FA3263232C17312F00372293 /* Furniture-SwiftUIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA3263012C17312B00372293 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					FA3263082C17312B00372293 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					FA3263182C17312F00372293 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = FA3263082C17312B00372293;
+					};
+					FA3263222C17312F00372293 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = FA3263082C17312B00372293;
+					};
+				};
+			};
+			buildConfigurationList = FA3263042C17312B00372293 /* Build configuration list for PBXProject "Furniture-SwiftUI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FA3263002C17312B00372293;
+			productRefGroup = FA32630A2C17312B00372293 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FA3263082C17312B00372293 /* Furniture-SwiftUI */,
+				FA3263182C17312F00372293 /* Furniture-SwiftUITests */,
+				FA3263222C17312F00372293 /* Furniture-SwiftUIUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA3263072C17312B00372293 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA3263142C17312E00372293 /* Preview Assets.xcassets in Resources */,
+				FA3263112C17312E00372293 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA3263172C17312F00372293 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA3263212C17312F00372293 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA3263052C17312B00372293 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA32630F2C17312B00372293 /* ContentView.swift in Sources */,
+				FA32630D2C17312B00372293 /* Furniture_SwiftUIApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA3263152C17312F00372293 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA32631E2C17312F00372293 /* Furniture_SwiftUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA32631F2C17312F00372293 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA3263282C17312F00372293 /* Furniture_SwiftUIUITests.swift in Sources */,
+				FA32632A2C17312F00372293 /* Furniture_SwiftUIUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FA32631B2C17312F00372293 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA3263082C17312B00372293 /* Furniture-SwiftUI */;
+			targetProxy = FA32631A2C17312F00372293 /* PBXContainerItemProxy */;
+		};
+		FA3263252C17312F00372293 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA3263082C17312B00372293 /* Furniture-SwiftUI */;
+			targetProxy = FA3263242C17312F00372293 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA32632B2C17312F00372293 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FA32632C2C17312F00372293 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FA32632E2C17312F00372293 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Furniture-SwiftUI/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ownMVVMExample.com.Furniture-SwiftUI";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FA32632F2C17312F00372293 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Furniture-SwiftUI/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ownMVVMExample.com.Furniture-SwiftUI";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FA3263312C17312F00372293 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ownMVVMExample.com.Furniture-SwiftUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Furniture-SwiftUI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Furniture-SwiftUI";
+			};
+			name = Debug;
+		};
+		FA3263322C17312F00372293 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ownMVVMExample.com.Furniture-SwiftUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Furniture-SwiftUI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Furniture-SwiftUI";
+			};
+			name = Release;
+		};
+		FA3263342C17312F00372293 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ownMVVMExample.com.Furniture-SwiftUIUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Furniture-SwiftUI";
+			};
+			name = Debug;
+		};
+		FA3263352C17312F00372293 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ownMVVMExample.com.Furniture-SwiftUIUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Furniture-SwiftUI";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FA3263042C17312B00372293 /* Build configuration list for PBXProject "Furniture-SwiftUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA32632B2C17312F00372293 /* Debug */,
+				FA32632C2C17312F00372293 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA32632D2C17312F00372293 /* Build configuration list for PBXNativeTarget "Furniture-SwiftUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA32632E2C17312F00372293 /* Debug */,
+				FA32632F2C17312F00372293 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA3263302C17312F00372293 /* Build configuration list for PBXNativeTarget "Furniture-SwiftUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA3263312C17312F00372293 /* Debug */,
+				FA3263322C17312F00372293 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA3263332C17312F00372293 /* Build configuration list for PBXNativeTarget "Furniture-SwiftUIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA3263342C17312F00372293 /* Debug */,
+				FA3263352C17312F00372293 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FA3263012C17312B00372293 /* Project object */;
+}
